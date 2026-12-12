@@ -1,0 +1,25 @@
+/camera_1/aravis_camera:
+    ros__parameters:
+      ip_address: "169.254.128.216"
+
+/camera_2/aravis_camera:
+    ros__parameters:
+      ip_address: "169.254.202.104"
+  
+/camera_3/aravis_camera:
+    ros__parameters:
+      ip_address: "169.254.202.104"
+
+/camera_4/aravis_camera:
+    ros__parameters:
+      ip_address: "169.254.202.104"
+
+/camera_5/aravis_camera:
+    ros__parameters:
+      ip_address: "169.254.202.104"
+  
+/**:
+  ros__parameters:
+    frame_rate: 20.0
+    exposure_time: 8000
+    acquisition_mode: 0

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Datos y modelos pesados (no se versionan; ver README)
+*.tfrecord*
+finetuned_octo_models/
+tensorflow_datasets/
